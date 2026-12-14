@@ -1,0 +1,725 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Insights | Panther Digital Solutions</title>
+    <meta name="description" content="Explore insights about TMS, logistics, FASTag, GST, fleet management and supply chain technology.">
+
+    <link rel="stylesheet" href="assets/style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <style>
+        .insight-visual {
+            position: relative;
+            overflow: hidden;
+            background: #eef6ff;
+        }
+
+        .insight-visual > img,
+        .insight-visual > video,
+        .insight-visual > svg {
+            width: 100%;
+            height: 100%;
+            display: block;
+            object-fit: cover;
+        }
+
+        .insight-visual > svg {
+            transition: transform .5s ease;
+        }
+
+        .insight-card:hover .insight-visual > svg {
+            transform: scale(1.04);
+        }
+
+        .gst-visual {
+            background: linear-gradient(135deg, #e7f5ff, #f4efff);
+        }
+
+        .gst-visual svg {
+            padding: 12px;
+        }
+
+        .insight-video {
+            object-fit: cover;
+        }
+
+        .insight-play-label {
+            z-index: 2;
+        }
+
+        .footer-social a {
+            transition: .3s ease;
+        }
+
+        .footer-social a:hover {
+            transform: translateY(-5px);
+        }
+
+        .floating-social a {
+            transition: .3s ease;
+        }
+
+        .floating-social a:hover {
+            transform: scale(1.12);
+        }
+
+        @media(max-width: 600px) {
+            .insight-visual {
+                min-height: 190px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- ANNOUNCEMENT BAR -->
+<div class="announcement">
+    <span class="pulse"></span>
+    Ideas and insights for modern transporters
+
+    <a href="index.html#demo">Talk to Panther ↗</a>
+
+    <a class="announcement-contact" href="tel:9810710683">
+        <i class="fa-solid fa-phone"></i> 9810710683
+    </a>
+</div>
+
+
+<!-- NAVBAR -->
+<header class="site-header">
+
+    <a class="brand" href="index.html" aria-label="Panther Digital Solutions home">
+        <img class="brand-logo"
+             src="assets/panther-digital-solutions-logo.png"
+             alt="Panther Digital Solutions">
+    </a>
+
+    <button class="menu-toggle" aria-label="Open navigation">☰</button>
+
+    <nav class="nav-links">
+
+        <a href="index.html">Home</a>
+
+        <div class="nav-dropdown">
+
+            <a class="nav-dropdown-toggle" href="features.html">
+                Services <i class="fa-solid fa-chevron-down"></i>
+            </a>
+
+            <div class="nav-dropdown-menu">
+                <a href="features.html">Features</a>
+                <a href="modules.html">Modules</a>
+                <a href="api-solutions.html">API Solutions</a>
+            </div>
+
+        </div>
+
+        <a href="about.html">About</a>
+        <a class="active" href="blog.html">Insights</a>
+
+    </nav>
+
+    <div class="nav-actions">
+        
+        <a class="btn btn-primary btn-small" href="index.html#demo">
+            Book a Free Demo
+        </a>
+    </div>
+
+</header>
+
+
+<main>
+
+<!-- PAGE HERO -->
+<section class="page-hero">
+
+    <div class="container">
+
+        <div class="eyebrow">PANTHER JOURNAL</div>
+
+        <h1>
+            Insights for modern
+            <br>
+            <em>transporters.</em>
+        </h1>
+
+        <p>
+            Practical perspectives on logistics, fleet operations,
+            GST, FASTag, APIs and supply chain efficiency.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- INSIGHTS CARDS -->
+<section class="section">
+
+    <div class="container">
+
+        <div class="blog-grid">
+
+
+            <!-- CARD 1: TMS VIDEO -->
+            <article class="blog-card insight-card featured-blog reveal">
+
+                <div class="insight-visual">
+
+                    <video
+                        class="insight-video"
+                        controls
+                        muted
+                        playsinline
+                        preload="metadata"
+                        poster="assets/characters/smart-manager.png">
+
+                        <source src="assets/videos/panther-tms-explainer.mp4" type="video/mp4">
+
+                        Your browser does not support video playback.
+
+                    </video>
+
+                    <span class="insight-play-label">
+                        20-SECOND TMS EXPLAINER
+                    </span>
+
+                </div>
+
+                <div class="insight-card-copy">
+
+                    <div class="blog-meta">
+                        TRANSPORT MANAGEMENT · VIDEO
+                    </div>
+
+                    <h2>
+                        How a TMS brings every trip into one workflow
+                    </h2>
+
+                    <p>
+                        See how trip planning, dispatch, vehicle visibility
+                        and settlement can work together instead of living
+                        in separate registers and calls.
+                    </p>
+
+                    <a href="features.html">
+                        Explore TMS features ↗
+                    </a>
+
+                </div>
+
+            </article>
+
+
+            <!-- CARD 2: FASTAG -->
+            <article class="blog-card insight-card reveal">
+
+                <div class="insight-visual">
+
+                    <img
+                        loading="lazy"
+                        src="assets/insights/fastag.svg"
+                        alt="FASTag toll reconciliation illustration">
+
+                </div>
+
+                <div class="insight-card-copy">
+
+                    <div class="blog-meta">
+                        FASTAG · FLEET COSTS
+                    </div>
+
+                    <h2>
+                        FASTag reconciliation without manual follow-ups
+                    </h2>
+
+                    <p>
+                        Connect toll transactions with vehicle and trip
+                        records to make expense checks easier to review.
+                    </p>
+
+                    <a href="modules.html">
+                        Explore fleet modules ↗
+                    </a>
+
+                </div>
+
+            </article>
+
+
+            <!-- CARD 3: GST FINANCE - NEW COLOURFUL SVG -->
+            <article class="blog-card insight-card reveal">
+
+                <div class="insight-visual gst-visual">
+
+                    <svg
+                        viewBox="0 0 600 300"
+                        xmlns="http://www.w3.org/2000/svg"
+                        role="img"
+                        aria-label="Colourful GST invoice, calculator, rupee and finance illustration">
+
+                        <defs>
+
+                            <linearGradient id="gstBg" x1="0" y1="0" x2="1" y2="1">
+                                <stop offset="0%" stop-color="#e0f2fe"/>
+                                <stop offset="100%" stop-color="#f3e8ff"/>
+                            </linearGradient>
+
+                            <linearGradient id="gstPaper" x1="0" y1="0" x2="1" y2="1">
+                                <stop offset="0%" stop-color="#ffffff"/>
+                                <stop offset="100%" stop-color="#eff6ff"/>
+                            </linearGradient>
+
+                        </defs>
+
+                        <rect width="600" height="300" fill="url(#gstBg)"/>
+
+                        <circle cx="520" cy="55" r="95" fill="#14b8a6" opacity=".12"/>
+                        <circle cx="65" cy="260" r="85" fill="#fb923c" opacity=".13"/>
+
+                        <!-- Invoice -->
+                        <rect x="185" y="30" width="190" height="235"
+                              rx="18" fill="url(#gstPaper)"
+                              stroke="#19375d" stroke-width="7"/>
+
+                        <rect x="210" y="52" width="140" height="34"
+                              rx="7" fill="#dbeafe"/>
+
+                        <text x="280" y="75"
+                              text-anchor="middle"
+                              font-size="17"
+                              font-weight="800"
+                              fill="#2563eb">INVOICE</text>
+
+                        <path d="M225 110 H335"
+                              stroke="#19375d"
+                              stroke-width="8"
+                              stroke-linecap="round"/>
+
+                        <path d="M225 137 H315"
+                              stroke="#94a3b8"
+                              stroke-width="7"
+                              stroke-linecap="round"/>
+
+                        <path d="M225 160 H325"
+                              stroke="#94a3b8"
+                              stroke-width="7"
+                              stroke-linecap="round"/>
+
+                        <rect x="225" y="180" width="110" height="48"
+                              rx="10" fill="#dbeafe"/>
+
+                        <text x="280" y="211"
+                              text-anchor="middle"
+                              font-size="25"
+                              font-weight="800"
+                              fill="#2563eb">GST</text>
+
+                        <!-- Calculator -->
+                        <rect x="50" y="90" width="105" height="150"
+                              rx="16" fill="#ffffff"
+                              stroke="#0d9488" stroke-width="7"/>
+
+                        <rect x="68" y="108" width="69" height="30"
+                              rx="5" fill="#ccfbf1"/>
+
+                        <text x="102" y="130"
+                              text-anchor="middle"
+                              font-size="15"
+                              font-weight="700"
+                              fill="#0f766e">123</text>
+
+                        <g fill="#14b8a6">
+                            <circle cx="80" cy="165" r="8"/>
+                            <circle cx="125" cy="165" r="8"/>
+                            <circle cx="80" cy="205" r="8"/>
+                            <circle cx="125" cy="205" r="8"/>
+                        </g>
+
+                        <!-- Rupee -->
+                        <circle cx="450" cy="155" r="62" fill="#fef3c7"/>
+
+                        <text x="450" y="179"
+                              text-anchor="middle"
+                              font-size="72"
+                              font-weight="800"
+                              fill="#f59e0b">₹</text>
+
+                        <!-- Growth chart -->
+                        <path d="M390 270 L435 235 L475 250 L535 190"
+                              fill="none"
+                              stroke="#f97316"
+                              stroke-width="9"
+                              stroke-linecap="round"
+                              stroke-linejoin="round"/>
+
+                        <path d="M510 190 H535 V215"
+                              fill="none"
+                              stroke="#f97316"
+                              stroke-width="8"
+                              stroke-linecap="round"/>
+
+                        <circle cx="90" cy="45" r="12" fill="#14b8a6"/>
+                        <circle cx="535" cy="270" r="12" fill="#8b5cf6"/>
+
+                    </svg>
+
+                </div>
+
+                <div class="insight-card-copy">
+
+                    <div class="blog-meta">
+                        GST · FINANCE
+                    </div>
+
+                    <h2>
+                        Keep transport billing and GST records organised
+                    </h2>
+
+                    <p>
+                        Understand how connected billing, e-invoicing
+                        workflows and reports can reduce repetitive
+                        data entry.
+                    </p>
+
+                    <a href="api-solutions.html">
+                        Explore API solutions ↗
+                    </a>
+
+                </div>
+
+            </article>
+
+
+            <!-- CARD 4: FLEET MANAGEMENT -->
+            <article class="blog-card insight-card reveal">
+
+                <div class="insight-visual">
+
+                    <img
+                        loading="lazy"
+                        src="assets/insights/fleet-visibility.svg"
+                        alt="Fleet visibility and route monitoring illustration">
+
+                </div>
+
+                <div class="insight-card-copy">
+
+                    <div class="blog-meta">
+                        FLEET MANAGEMENT
+                    </div>
+
+                    <h2>
+                        What fleet visibility really means for daily operations
+                    </h2>
+
+                    <p>
+                        Bring vehicles, route updates, driver information
+                        and document alerts into a clearer operational view.
+                    </p>
+
+                    <a href="features.html">
+                        See platform capabilities ↗
+                    </a>
+
+                </div>
+
+            </article>
+
+
+            <!-- CARD 5: VERIFICATION API -->
+            <article class="blog-card insight-card reveal">
+
+                <div class="insight-visual">
+
+                    <img
+                        loading="lazy"
+                        src="assets/insights/verification-api.svg"
+                        alt="Verification API workflow illustration">
+
+                </div>
+
+                <div class="insight-card-copy">
+
+                    <div class="blog-meta">
+                        VERIFICATION · APIs
+                    </div>
+
+                    <h2>
+                        Where verification APIs fit into logistics
+                    </h2>
+
+                    <p>
+                        Learn how digital verification can support driver
+                        onboarding, vehicle checks and compliance workflows.
+                    </p>
+
+                    <a href="api-solutions.html">
+                        View API catalog ↗
+                    </a>
+
+                </div>
+
+            </article>
+
+
+            <!-- CARD 6: SUPPLY CHAIN -->
+            <article class="blog-card insight-card reveal">
+
+                <div class="insight-visual">
+
+                    <img
+                        loading="lazy"
+                        src="assets/insights/supply-chain.svg"
+                        alt="Supply chain planning and delivery illustration">
+
+                </div>
+
+                <div class="insight-card-copy">
+
+                    <div class="blog-meta">
+                        SUPPLY CHAIN
+                    </div>
+
+                    <h2>
+                        Build a more connected supply chain process
+                    </h2>
+
+                    <p>
+                        Connect planning, movement updates, proof of delivery
+                        and financial closure across the journey.
+                    </p>
+
+                    <a href="modules.html">
+                        Explore connected modules ↗
+                    </a>
+
+                </div>
+
+            </article>
+
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- CTA SECTION -->
+<section class="section slim-cta">
+
+    <div class="container slim-cta-inner">
+
+        <div>
+
+            <div class="eyebrow light">
+                PUT IDEAS INTO ACTION
+            </div>
+
+            <h2>
+                Let's improve the way you move.
+            </h2>
+
+        </div>
+
+        <div class="hero-buttons">
+
+            <a class="btn btn-light" href="index.html#demo">
+                Book a Free Demo ↗
+            </a>
+
+            <a class="btn btn-consult" href="index.html#demo">
+                Book a Free Consultation ↗
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+</main>
+
+
+<!-- COMMON FOOTER -->
+<footer class="footer">
+
+    <div class="container">
+
+        <div class="footer-main">
+
+            <div class="footer-brand">
+
+                <a class="brand brand-footer" href="index.html">
+
+                    <img
+                        class="brand-logo"
+                        src="assets/panther-digital-solutions-logo.png"
+                        alt="Panther Digital Solutions">
+
+                </a>
+
+                <p>
+                    Transport technology that connects trips, fleet,
+                    tracking, compliance and finance in one practical workspace.
+                </p>
+
+            </div>
+
+
+            <div class="footer-col">
+
+                <b>EXPLORE</b>
+
+                <a href="features.html">Features</a>
+                <a href="modules.html">Modules</a>
+                <a href="api-solutions.html">API solutions</a>
+                <a href="about.html">About us</a>
+
+            </div>
+
+
+            <div class="footer-col">
+
+                <b>RESOURCES</b>
+
+                <a href="blog.html">Insights</a>
+                <a href="index.html#demo">Book a free demo</a>
+                <a href="index.html#demo">Book a free consultation</a>
+                
+
+            </div>
+
+
+            <div class="footer-contact">
+
+                <b>CONTACT PANTHER</b>
+
+                <a href="tel:01149872736">
+                    <i class="fa-solid fa-phone"></i>
+                    011-49872736
+                </a>
+
+                <a href="tel:18005710683">
+                    <i class="fa-solid fa-headset"></i>
+                    1800-571-0683
+                </a>
+
+                <a href="tel:9810710683">
+                    <i class="fa-solid fa-mobile-screen"></i>
+                    9810710683
+                </a>
+
+                <a href="mailto:sales@pantherdigitalsolutions.com">
+                    <i class="fa-solid fa-envelope"></i>
+                    sales@pantherdigitalsolutions.com
+                </a>
+
+                <a href="https://www.pantherdigitalsolutions.com"
+                   target="_blank" rel="noopener">
+                    <i class="fa-solid fa-globe"></i>
+                    pantherdigitalsolutions.com
+                </a>
+
+
+                <div class="footer-social">
+
+                    <a href="https://wa.me/919810710683"
+                       target="_blank" rel="noopener"
+                       aria-label="WhatsApp">
+                        <i class="fa-brands fa-whatsapp"></i>
+                    </a>
+
+                    <a href="https://www.instagram.com/pantherdigitalsolutions/"
+                       target="_blank" rel="noopener"
+                       aria-label="Instagram">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+
+                    <a href="https://www.youtube.com/results?search_query=Panther+Digital+Solutions"
+                       target="_blank" rel="noopener"
+                       aria-label="YouTube">
+                        <i class="fa-brands fa-youtube"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom"><a class="footer-admin-link" href="/admin" style="color:#8fb8d8;font-weight:700;margin-right:16px">Admin Panel ↗</a>
+
+            <span>
+                © 2026 Panther Digital Solutions Private Limited.
+                All rights reserved.
+            </span>
+
+            <span>
+                Transport smarter. Move together.
+            </span>
+
+            <button class="sound-toggle"
+                    type="button"
+                    aria-pressed="false">
+                ♪ Sound off
+            </button>
+
+        </div>
+
+    </div>
+
+</footer>
+
+
+<!-- FLOATING SOCIAL ICONS -->
+<aside class="floating-social" aria-label="Quick contact links">
+
+    <a class="float-web"
+       href="https://www.pantherdigitalsolutions.com"
+       target="_blank" rel="noopener"
+       aria-label="Website">
+
+        <i class="fa-solid fa-globe"></i>
+
+    </a>
+
+
+    <a class="float-instagram"
+       href="https://www.instagram.com/pantherdigitalsolutions/"
+       target="_blank" rel="noopener"
+       aria-label="Instagram">
+
+        <i class="fa-brands fa-instagram"></i>
+
+    </a>
+
+
+    <a class="float-whatsapp"
+       href="https://wa.me/919810710683"
+       target="_blank" rel="noopener"
+       aria-label="WhatsApp">
+
+        <i class="fa-brands fa-whatsapp"></i>
+
+    </a>
+
+</aside>
+
+
+<!-- JAVASCRIPT -->
+<script src="assets/main.js"></script>
+
+</body>
+</html>

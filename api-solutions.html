@@ -1,0 +1,48 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>API Solutions | Panther TMS</title><link rel="stylesheet" href="assets/style.css"><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" referrerpolicy="no-referrer"></head><body><div class="announcement"><span class="pulse"></span> Verification and tracking APIs for logistics <a href="index.html#demo">Talk to an API expert ↗</a><a class="announcement-contact" href="tel:9810710683"><i class="fa-solid fa-phone"></i> 9810710683</a></div><header class="site-header"><a class="brand" href="index.html" aria-label="Panther Digital Solutions home"><img class="brand-logo" src="assets/panther-digital-solutions-logo.png" alt="Panther Digital Solutions Private Limited"></a><button class="menu-toggle">☰</button><nav class="nav-links"><a href="index.html">Home</a><div class="nav-dropdown"><a class="nav-dropdown-toggle active" href="features.html">Services <i class="fa-solid fa-chevron-down"></i></a><div class="nav-dropdown-menu">
+<a class="" href="features.html">Features</a>
+<a class="" href="modules.html">Modules</a>
+<a class="active" href="api-solutions.html">API Solutions</a>
+</div></div><a href="about.html">About</a><a href="blog.html">Insights</a></nav><div class="nav-actions"><a class="btn btn-primary btn-small" href="index.html#demo">Book a Free Demo</a></div></header><main><section class="page-hero"><div class="container"><div class="eyebrow">LOGISTICS TECHNOLOGY PLATFORM</div><h1>Verification APIs.<br><em>Built to connect.</em></h1><p>Integrate DL, RC, Fastag, GST, PAN, GSTR, vehicle and driver verification into your applications with developer-friendly API workflows.</p><div class="page-hero-meta"><span>REST + JSON</span><span>OAUTH AUTHENTICATION</span><span>SANDBOX ENVIRONMENT</span></div></div></section><section class="section"><div class="container"><div class="section-heading split"><div><div class="eyebrow">API CATALOG</div><h2>Useful data.<br><em>Practical use cases.</em></h2></div><p>Explore verification and tracking services designed to support onboarding, compliance and transport operations.</p></div><div class="api-grid"><article class="api-card"><span>01 / IDENTITY</span><h3>DL Verification API</h3><p>Validate driving licences and retrieve holder, validity and vehicle-class details.</p><b>Driver onboarding · Fleet compliance · Insurance checks</b></article><article class="api-card"><span>02 / VEHICLE</span><h3>RC Verification API</h3><p>Verify registration status, owner information, fitness and insurance details.</p><b>Vehicle onboarding · Risk assessment · Compliance</b></article><article class="api-card"><span>03 / MOVEMENT</span><h3>Fastag Tracking API</h3><p>Access toll crossing events and transaction history to support trip progress and reconciliation.</p><b>Trip tracking · Toll reconciliation · ETA signals</b></article><article class="api-card"><span>04 / TAX</span><h3>GST Verification API</h3><p>Confirm GSTIN validity, legal or trade name and registration status.</p><b>Vendor onboarding · Invoice validation · KYC</b></article><article class="api-card"><span>05 / IDENTITY</span><h3>PAN Verification API</h3><p>Authenticate PAN details and name matches for KYC and billing workflows.</p><b>Customer KYC · Vendor verification · Payments</b></article><article class="api-card"><span>06 / RETURNS</span><h3>GSTR API</h3><p>Fetch return data and status signals to support tax reconciliation.</p><b>Tax reconciliation · Compliance dashboards · Audits</b></article><article class="api-card"><span>07 / VEHICLE DATA</span><h3>Vehicle Information API</h3><p>Retrieve vehicle make, model, class and registration details from a registration number.</p><b>Onboarding · Underwriting · Marketplace</b></article><article class="api-card"><span>08 / DRIVER SAFETY</span><h3>Driver Verification API</h3><p>Support document and identity checks as part of driver onboarding and safety processes.</p><b>Driver onboarding · Compliance · Safety</b></article></div></div></section><section class="section developer-section"><div class="container developer-layout"><div><div class="eyebrow">DEVELOPER EXPERIENCE</div><h2>Designed for integration.<br><em>Ready to scale.</em></h2><p>Start with a sandbox, authenticate securely and work with structured JSON responses. Full endpoint documentation and credentials are shared as part of API access.</p><div class="developer-pills"><span>REST APIs</span><span>JSON responses</span><span>OAuth 2.0</span><span>Sandbox</span><span>Integration support</span></div></div><div class="code-window"><div class="code-head"><span>RC VERIFICATION · EXAMPLE</span><span>● ● ●</span></div><pre><code>POST /v1/verify/rc
+Authorization: Bearer &lt;access_token&gt;
+Content-Type: application/json
+
+{
+  "registration_number": "DL01AB1234"
+}
+
+// Illustrative response
+{
+  "status": "success",
+  "data": {
+    "vehicle_class": "LMV",
+    "insurance_valid": true
+  }
+}</code></pre><small>Illustrative example only. Production access and full documentation are provided separately.</small></div></div></section><section class="section faq-section"><div class="container narrow"><div class="section-heading centered"><div class="eyebrow">FAQ</div><h2>API questions, <em>answered.</em></h2></div><details><summary>What authentication do the APIs use?</summary><p>The API information describes OAuth 2.0 token-based authentication over HTTPS.</p></details><details><summary>Is a sandbox environment available?</summary><p>Yes. A sandbox environment is available for testing integration flows before production use.</p></details><details><summary>What response format do APIs return?</summary><p>API responses use structured JSON data.</p></details><details><summary>How can we request API access?</summary><p>Use the demo request form to connect with the Panther team and discuss credentials and documentation.</p></details></div></section><section class="section slim-cta"><div class="container slim-cta-inner"><div><div class="eyebrow light">READY TO INTEGRATE?</div><h2>Let's connect your stack.</h2></div><div class="hero-buttons"><a class="btn btn-light" href="index.html#demo">Book a Free Demo ↗</a><a class="btn btn-consult" href="index.html#demo">Book a Free Consultation ↗</a></div></div></section></main><footer class="footer">
+  <div class="container">
+    <div class="footer-main">
+      <div class="footer-brand">
+        <a class="brand brand-footer" href="index.html" aria-label="Panther Digital Solutions home"><img class="brand-logo" src="assets/panther-digital-solutions-logo.png" alt="Panther Digital Solutions Private Limited"></a>
+        <p>Transport technology that connects trips, fleet, tracking, compliance and finance in one practical workspace.</p>
+      </div>
+      <div class="footer-col"><b>EXPLORE</b><a href="features.html">Features</a><a href="modules.html">Modules</a><a href="api-solutions.html">API solutions</a><a href="about.html">About us</a></div>
+      <div class="footer-col"><b>RESOURCES</b><a href="blog.html">Insights</a><a href="index.html#demo">Book a free demo</a><a href="index.html#demo">Book a free consultation</a></div>
+      <div class="footer-contact"><b>CONTACT PANTHER</b>
+        <a href="tel:01149872736"><i class="fa-solid fa-phone"></i> 011-49872736</a>
+        <a href="tel:18005710683"><i class="fa-solid fa-headset"></i> 1800-571-0683</a>
+        <a href="tel:9810710683"><i class="fa-solid fa-mobile-screen"></i> 9810710683</a>
+        <a href="mailto:sales@pantherdigitalsolutions.com"><i class="fa-solid fa-envelope"></i> sales@pantherdigitalsolutions.com</a>
+        <a href="https://www.pantherdigitalsolutions.com" target="_blank" rel="noopener"><i class="fa-solid fa-globe"></i> pantherdigitalsolutions.com</a>
+        <div class="footer-social" aria-label="Social links">
+          <a href="https://wa.me/919810710683" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+          <a href="https://www.instagram.com/pantherdigitalsolutions/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="https://www.youtube.com/results?search_query=Panther+Digital+Solutions" target="_blank" rel="noopener" aria-label="YouTube search"><i class="fa-brands fa-youtube"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom"><a class="footer-admin-link" href="/admin" style="color:#8fb8d8;font-weight:700;margin-right:16px">Admin Panel ↗</a><span>© 2026 Panther Digital Solutions Private Limited. All rights reserved.</span><span>Transport smarter. Move together.</span><button class="sound-toggle" type="button" aria-pressed="false">♪ Sound off</button></div>
+  </div>
+</footer><aside class="floating-social" aria-label="Quick contact links">
+  <a class="float-web" href="https://www.pantherdigitalsolutions.com" target="_blank" rel="noopener" aria-label="Website"><i class="fa-solid fa-globe"></i></a>
+  <a class="float-instagram" href="https://www.instagram.com/pantherdigitalsolutions/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+  <a class="float-whatsapp" href="https://wa.me/919810710683" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+</aside><script src="assets/main.js"></script></body></html>

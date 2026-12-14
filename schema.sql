@@ -1,0 +1,45 @@
+CREATE DATABASE IF NOT EXISTS panther_tms CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+USE panther_tms;
+CREATE TABLE IF NOT EXISTS users (
+  id BIGINT PRIMARY KEY AUTO_INCREMENT,
+  name VARCHAR(120) NOT NULL,
+  email VARCHAR(190) NOT NULL UNIQUE,
+  password_hash VARCHAR(255) NOT NULL,
+  role VARCHAR(30) NOT NULL DEFAULT 'client',
+  is_active TINYINT(1) NOT NULL DEFAULT 1,
+  created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+CREATE TABLE IF NOT EXISTS demo_enquiries (
+  id BIGINT PRIMARY KEY AUTO_INCREMENT,
+  name VARCHAR(120) NOT NULL,
+  contact VARCHAR(190) NOT NULL,
+  company VARCHAR(160) NULL,
+  created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+  status VARCHAR(30) NOT NULL DEFAULT 'new',
+  INDEX idx_demo_created(created_at)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+
+CREATE TABLE IF NOT EXISTS tms_records (
+  id BIGINT PRIMARY KEY AUTO_INCREMENT,
+  record_type ENUM('trip','vehicle','driver','finance') NOT NULL,
+  record_date DATE NOT NULL,
+  title VARCHAR(180) NOT NULL,
+  reference_no VARCHAR(100) NULL,
+  status VARCHAR(50) NOT NULL DEFAULT 'Pending',
+  amount DECIMAL(14,2) NOT NULL DEFAULT 0,
+  details TEXT NULL,
+  created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+  updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
+  INDEX idx_type_date(record_type,record_date),
+  INDEX idx_record_date(record_date)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+
+CREATE TABLE IF NOT EXISTS activity_logs (
+  id BIGINT PRIMARY KEY AUTO_INCREMENT,
+  user_id BIGINT NULL,
+  action VARCHAR(80) NOT NULL,
+  record_type VARCHAR(30),
+  record_id BIGINT,
+  created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+  INDEX idx_activity_created(created_at)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
